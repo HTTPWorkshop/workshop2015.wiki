@@ -18,7 +18,7 @@ There are a number of international airports in the region, including Frankfurt 
 
 There's also the local airport Münster/Osnabrück (FMO) which can be the best choice when arriving with an internal flight in Frankfurt or Munich (MUC).
 
-(People arriving from the UK note that there's a nice direct flight from London City Airport)
+(People arriving from the UK note that there's a nice direct flight from London "Southend")
 
 
 Details of train service to Münster can be found at [bahn.de](http://www.bahn.de/i/view/overseas/en/index.shtml).
