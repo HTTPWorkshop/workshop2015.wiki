@@ -36,6 +36,8 @@ The most convenient DB station to arrive at is `Münster(Westf)Hbf`. Taxis will 
 
 We strongly suggest you stay at the Factory Hotel; special rates will be e-mailed to you.
 
+Note that coffee and croissants will be served at the conference, so depending on your needs, you might not need to pay extra for breakfast.
+
 
 ## Meals
 
