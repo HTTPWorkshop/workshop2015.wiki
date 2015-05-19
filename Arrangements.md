@@ -14,14 +14,23 @@ Germany
 
 ## Travel
 
-There are a number of international airports in the region, including Frankfurt (FRA) and Dusseldorf (DUS). Details of train service to Münster can be found at [bahn.de](http://www.bahn.de/i/view/overseas/en/index.shtml).
+There are a number of international airports in the region, including Frankfurt (FRA) and Dusseldorf (DUS).
+
+There's also the local airport Münster-Osnabrück (FMO) which can be the best choice when arriving with an internal flight in Frankfurt or Munich (MUC).
+
+(People arriving from the UK note that there's a nice direct flight from London City Airport)
+
+
+Details of train service to Münster can be found at [bahn.de](http://www.bahn.de/i/view/overseas/en/index.shtml).
 
 Approximate travel times to Münster by train from:
 
 * FRA: 3 Hours
 * DUS: 1.5 Hours
 
-The most convenient DB station to alight at is `Münster(Westf)Hbf`. Taxis will be available at the station.
+(Both connections usually require changing trains at least once)
+
+The most convenient DB station to arrive at is `Münster(Westf)Hbf`. Taxis will be available at the station.
 
 ## Accommodation
 
