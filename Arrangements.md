@@ -14,9 +14,9 @@ Germany
 
 ## Travel
 
-There are a number of international airports in the region, including Frankfurt (FRA) and Dusseldorf (DUS).
+There are a number of international airports in the region, including Frankfurt (FRA) and Düsseldorf (DUS).
 
-There's also the local airport Münster-Osnabrück (FMO) which can be the best choice when arriving with an internal flight in Frankfurt or Munich (MUC).
+There's also the local airport Münster/Osnabrück (FMO) which can be the best choice when arriving with an internal flight in Frankfurt or Munich (MUC).
 
 (People arriving from the UK note that there's a nice direct flight from London City Airport)
 
@@ -36,8 +36,21 @@ The most convenient DB station to arrive at is `Münster(Westf)Hbf`. Taxis will 
 
 We strongly suggest you stay at the Factory Hotel; special rates will be e-mailed to you.
 
+
 ## Meals
 
 Lunch is included with registration, as will be morning and afternoon snacks.
 
 We will be arranging group dinners for some nights; details TBD.
+
+
+## Getting around in Münster
+
+The meeting hotel is around 1.5 miles from downtown with relatively frequent (12 min during the day) bus connections (lines 6 and 22).
+
+During the meeting and depending on weather conditions, it may be a good idea to rent a bycicle (either at the hotel or at the train station (https://www.radstation.de))
+
+
+## When stuck...
+
+Feel free to contact Julian Reschke (xmpp:julian.reschke@greenbytes.de or skype:julian.reschke)
