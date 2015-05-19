@@ -9,7 +9,7 @@ This is the logistics page for Workshop attendees; it will be updated, so please
 An der Germania Brauerei 5  
 48159 Münster  
 Germany  
-+49(0)251 4188-0
++49(0)251 4188-0  
 [map](https://www.google.com/maps?ll=51.977196,7.610747&z=14&t=m&hl=en&gl=US&mapclient=embed&cid=13591434485844717219)
 
 ## Travel
