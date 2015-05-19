@@ -1,4 +1,4 @@
-
+﻿
 # HTTP Workshop Arrangements
 
 This is the logistics page for Workshop attendees; it will be updated, so please check regularly.
@@ -30,7 +30,9 @@ Approximate travel times to Münster by train from:
 
 (Both connections usually require changing trains at least once)
 
-The most convenient DB station to arrive at is `Münster(Westf)Hbf`. Taxis will be available at the station.
+The most convenient DB station to arrive at is 'Münster (Westf) Hbf' (where 'Westf' stands for 'Westfalen'; there are a few more places called 'Münster' in Germany).
+
+Taxis will be available at the station.
 
 ## Accommodation
 
