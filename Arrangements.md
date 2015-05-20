@@ -52,7 +52,7 @@ We will be arranging group dinners for some nights; details TBD.
 
 The meeting hotel is around 1.5 miles from downtown with relatively frequent (12 min during the day) bus connections (lines 6 and 22).
 
-During the meeting and depending on weather conditions, it may be a good idea to rent a bycicle (either at the hotel or at the train station (https://www.radstation.de))
+During the meeting and depending on weather conditions, it may be a good idea to rent a bicycle (either at the hotel or at the train station (https://www.radstation.de))
 
 
 ## When stuck...
