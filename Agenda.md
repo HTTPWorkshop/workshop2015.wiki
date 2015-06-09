@@ -24,39 +24,39 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
 
 ## Monday, 27 July 2015
 
-* Session 1: Welcome, introductions, ground rules
+* Session 1: **Welcome, introductions, ground rules**
   * Presentation: HTTP According to Roy (Roy Fielding)
-* Session 2: HTTP as it's practiced: clients, server and intermediary viewpoints and concerns
+* Session 2: **HTTP as it's practiced**: clients, server and intermediary viewpoints and concerns
   * Presentation: A Browser's View of HTTP (Patrick McManus)
   * Presentation: An Intermediary's View of HTTP (Poul-Henning Kamp)
-* Session 3: HTTP/2: experiences, experiments and issues
+* Session 3: **HTTP/2**: experiences, experiments and issues
  * Presentation: HTTP/2 Implementation Experiences (Stefan Eissing)
 * Session 4: [Unconference](Unconference)
 
 ## Tuesday, 28 July 2015
 
-* Session 1: HTTP and the Transport Layer: UDP, DTLS, QUIC, cell networks, etc.
+* Session 1: **HTTP and the Transport Layer**: UDP, DTLS, QUIC, cell networks, etc.
  * Presentation: QUIC (Jana Iyengar)
  * Presentation: QUIC evaluation (Gaetano Carlucci)
-* Session 2: HTTP and the Transport Layer (continued)
-* Session 3: HTTP and the Transport Layer (continued)
+* Session 2: **HTTP and the Transport Layer** (continued)
+* Session 3: **HTTP and the Transport Layer** (continued)
 * Session 4: [Unconference](Unconference)
 
 ## Wednesday, 29 July 2015
 
-* Session 1: HTTP Security and Privacy: PKI, HTTPS everywhere, authentication, cookies, fingerprinting, onion routing
+* Session 1: **HTTP Security and Privacy**: PKI, HTTPS everywhere, authentication, cookies, fingerprinting, onion routing
  * Presentation: HTTP Security Overview (EKR or Mike West)
  * Presentation: HTTP Privacy and Anonymity (Mike Perry / Georg Koppen)
-* Session 2: HTTP Security and Privacy (continued)
-* Session 3: Caching and CDNs: interaction with encryption, content negotiation, cache keys, routing, alt-svc
+* Session 2: **HTTP Security and Privacy** (continued)
+* Session 3: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
  * Presentation: Blind Cache (Martin Thomson)
  * Presentation: Client Hints (Ilya Grigorik)
 * Session 4: [Unconference](Unconference)
 
 ## Thursday, 30 July 2015
 
-* Session 1: Caching and CDNs (continued)
-* Session 2: Odds and Ends
+* Session 1: **Caching and CDNs** (continued)
+* Session 2: **Odds and Ends**
   * Presentation: JSON Header Encoding (Julian Reschke)
-* Session 3: Odds and Ends (continued)
-* Session 4: Wrap-up: conclusions, feedback, next steps
+* Session 3: **Odds and Ends** (continued)
+* Session 4: **Wrap-up**: conclusions, feedback, next steps
