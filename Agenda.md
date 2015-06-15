@@ -51,7 +51,7 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
 * Session 3: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
  * Presentation: Blind Cache (Martin Thomson)
  * Presentation: Client Hints (Ilya Grigorik)
-* Session 4: [Unconference](Unconference)
+* Session 4: Social Event
 
 ## Thursday, 30 July 2015
 
