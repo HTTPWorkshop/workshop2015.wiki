@@ -33,6 +33,8 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
  * Presentation: HTTP/2 Implementation Experiences (Stefan Eissing)
 * Session 4: [Unconference](Unconference)
 
+On Monday night, we'll have a dinner will be sponsored by Mozilla.
+
 ## Tuesday, 28 July 2015
 
 * Session 1: **HTTP and the Transport Layer**: UDP, DTLS, QUIC, cell networks, etc.
