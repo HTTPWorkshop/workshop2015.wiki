@@ -36,7 +36,7 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Tuesday, 28 July 2015
 
 * Session 1: **HTTP and the Transport Layer**: UDP, DTLS, QUIC, cell networks, etc.
- * Presentation: _QUIC_ (Jana Iyengar)
+ * Presentation: _HTTP and the Transport Layer_ (Jana Iyengar)
  * Presentation: _QUIC evaluation_ (Gaetano Carlucci)
 * Session 2: **HTTP and the Transport Layer** (continued)
 * Session 3: **HTTP and the Transport Layer** (continued)
