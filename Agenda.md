@@ -16,19 +16,19 @@
 
 Some sessions will include planned presentations to get discussion going, but the main focus will always be on generating discussion, not just sitting and watching slides. As a result, we will give strong instructions to presenters to assume an expert audience, to be concise, and to identify major questions and unknowns to spur further discussion.
 
-A few sessions are identified as "[unconference](https://en.wikipedia.org/wiki/Unconference)" sessions. Planning for them happens over on the [Unconference wiki page](Unconference).
+A few sessions are identified as "[unconference](https://en.wikipedia.org/wiki/Unconference)" sessions. Planning for them happens over on the [Unconference wiki page](Unconference) - please suggest a session there if you have a specific topic you'd like to discuss.
 
 The mapping to sessions below is rough, and we expect to adapt the agenda as the workshop progresses.
 
 ## Monday, 27 July 2015
 
 * Session 1: **Welcome, introductions, ground rules**
-  * Presentation: HTTP, In Theory (Roy Fielding)
+  * Presentation: _HTTP, In Theory_ (Roy Fielding)
 * Session 2: **HTTP in practice**: clients, server and intermediary viewpoints and concerns
-  * Presentation: A Browser's View of HTTP (Patrick McManus)
-  * Presentation: An Intermediary's View of HTTP (Poul-Henning Kamp)
+  * Presentation: _A Browser's View of HTTP_ (Patrick McManus)
+  * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp)
 * Session 3: **HTTP/2**: experiences, experiments and issues
- * Presentation: HTTP/2 Implementation Experiences (Stefan Eissing)
+ * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing)
 * Session 4: [Unconference](Unconference)
 
 On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied form.
@@ -36,8 +36,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Tuesday, 28 July 2015
 
 * Session 1: **HTTP and the Transport Layer**: UDP, DTLS, QUIC, cell networks, etc.
- * Presentation: QUIC (Jana Iyengar)
- * Presentation: QUIC evaluation (Gaetano Carlucci)
+ * Presentation: _QUIC_ (Jana Iyengar)
+ * Presentation: _QUIC evaluation_ (Gaetano Carlucci)
 * Session 2: **HTTP and the Transport Layer** (continued)
 * Session 3: **HTTP and the Transport Layer** (continued)
 * Session 4: A Walk Through Münster - we'll wonder around Münster and continue the discussion.
@@ -45,18 +45,18 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Wednesday, 29 July 2015
 
 * Session 1: **HTTP Security and Privacy**: PKI, HTTPS everywhere, authentication, cookies, fingerprinting, onion routing
- * Presentation: HTTP Security Overview (EKR or Mike West)
- * Presentation: HTTP Privacy and Anonymity (Mike Perry / Georg Koppen)
+ * Presentation: _HTTP Security Overview_ (EKR or Mike West)
+ * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
 * Session 2: **HTTP Security and Privacy** (continued)
 * Session 3: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
- * Presentation: Blind Cache (Martin Thomson)
- * Presentation: Client Hints (Ilya Grigorik)
+ * Presentation: _Blind Cache_ (Martin Thomson)
+ * Presentation: _Client Hints_ (Ilya Grigorik)
 * Session 4: [Unconference](Unconference)
 
 ## Thursday, 30 July 2015
 
 * Session 1: **Caching and CDNs** (continued)
 * Session 2: **Odds and Ends**
-  * Presentation: JSON Header Encoding (Julian Reschke)
+  * Presentation: _JSON Header Encoding_ (Julian Reschke)
 * Session 3: **Odds and Ends** (continued)
 * Session 4: **Wrap-up**: conclusions, feedback, next steps
