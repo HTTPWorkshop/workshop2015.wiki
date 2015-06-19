@@ -48,7 +48,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _HTTP Security Overview_ (EKR or Mike West)
  * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
 * Session 2: **HTTP Security and Privacy** (continued)
-* Session 3: 
+* Session 3: **HTTP Semantics** - Headers, Methods and Status codes, and more subtle things
+ * Presentation: _HTTP Semantics (and their legacy syntax)_ (Julian Reschke)
 * Session 4: [Unconference](Unconference)
 
 ## Thursday, 30 July 2015
