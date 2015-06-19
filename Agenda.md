@@ -49,14 +49,12 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
 * Session 2: **HTTP Security and Privacy** (continued)
 * Session 3: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
- * Presentation: _Blind Cache_ (Martin Thomson)
- * Presentation: _Client Hints_ (Ilya Grigorik)
+ * Presentation: _Caching, Intermediation and the Modern Web_ (Martin Thomson)
 * Session 4: [Unconference](Unconference)
 
 ## Thursday, 30 July 2015
 
 * Session 1: **Caching and CDNs** (continued)
 * Session 2: **Odds and Ends**
-  * Presentation: _JSON Header Encoding_ (Julian Reschke)
 * Session 3: **Odds and Ends** (continued)
 * Session 4: **Wrap-up**: conclusions, feedback, next steps
