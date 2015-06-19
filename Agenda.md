@@ -40,7 +40,7 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _QUIC evaluation_ (Gaetano Carlucci)
 * Session 2: **HTTP and the Transport Layer** (continued)
 * Session 3: **HTTP and the Transport Layer** (continued)
-* Session 4: A Walk Through Münster - we'll wonder around Münster and continue the discussion.
+* Session 4: **A Walk Through Münster** - we'll wonder around town and continue the discussion.
 
 ## Wednesday, 29 July 2015
 
@@ -48,13 +48,13 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _HTTP Security Overview_ (EKR or Mike West)
  * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
 * Session 2: **HTTP Security and Privacy** (continued)
-* Session 3: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
- * Presentation: _Caching, Intermediation and the Modern Web_ (Martin Thomson)
+* Session 3: 
 * Session 4: [Unconference](Unconference)
 
 ## Thursday, 30 July 2015
 
-* Session 1: **Caching and CDNs** (continued)
-* Session 2: **Odds and Ends**
-* Session 3: **Odds and Ends** (continued)
+* Session 1: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
+ * Presentation: _Caching, Intermediation and the Modern Web_ (Martin Thomson)
+* Session 2: **Caching and CDNs** (continued)
+* Session 3: **What's missing**: Identify what else HTTP needs (or doesn't)
 * Session 4: **Wrap-up**: conclusions, feedback, next steps
