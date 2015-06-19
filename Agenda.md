@@ -12,7 +12,7 @@
 * 13:30 - Session 3
 * 15:30 - Afternoon break
 * 16:00 - Session 4
-* 17:30 - Break for day - *Depending on how people feel, we may break early some days*
+* 17:30 - Break for day - *we may break early some days*
 
 Some sessions will include planned presentations to get discussion going, but the main focus will always be on generating discussion, not just sitting and watching slides. As a result, we will give strong instructions to presenters to assume an expert audience, to be concise, and to identify major questions and unknowns to spur further discussion.
 
