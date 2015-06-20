@@ -52,6 +52,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _HTTP Semantics (and their legacy syntax)_ (Julian Reschke)
 * Session 4: [Unconference](Unconference)
 
+On Wednesday night, dinner is sponsored by Google. Please RSVP with the supplied form.
+
 ## Thursday, 30 July 2015
 
 * Session 1: **Caching and CDNs**: interaction with encryption, content negotiation, cache keys, routing, alt-svc
