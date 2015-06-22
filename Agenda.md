@@ -49,7 +49,7 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
  * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
 * Session 2: **HTTP Security and Privacy** (continued)
 * Session 3: **HTTP Semantics** - Headers, Methods and Status codes, and more subtle things
- * Presentation: _HTTP Semantics (and their legacy syntax)_ (Julian Reschke)
+ * Presentation: _Evolving HTTP Header Fields_ (Julian Reschke)
 * Session 4: [Unconference](Unconference)
 
 On Wednesday night, dinner is sponsored by Google. Please RSVP with the supplied form.
