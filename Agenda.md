@@ -25,10 +25,10 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
 * Session 1: **Welcome, introductions, ground rules**
   * Presentation: _HTTP, In Theory_ (Roy Fielding)
 * Session 2: **HTTP in practice**: clients, server and intermediary viewpoints and concerns
-  * Presentation: _A Browser's View of HTTP_ (Patrick McManus)
-  * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp)
+  * Presentation: _A Browser's View of HTTP_ (Patrick McManus?)
+  * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp?)
 * Session 3: **HTTP/2**: experiences, experiments and issues
- * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing)
+ * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing?)
 * Session 4: [Unconference](Unconference)
 
 On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied form.
@@ -36,8 +36,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Tuesday, 28 July 2015
 
 * Session 1: **HTTP and the Transport Layer**: UDP, DTLS, QUIC, cell networks, etc.
- * Presentation: _HTTP and the Transport Layer_ (Jana Iyengar)
- * Presentation: _QUIC evaluation_ (Gaetano Carlucci)
+ * Presentation: _HTTP and the Transport Layer_ (Jana Iyengar?)
+ * Presentation: _QUIC evaluation_ (Gaetano Carlucci??)
 * Session 2: **HTTP and the Transport Layer** (continued)
 * Session 3: **HTTP and the Transport Layer** (continued)
 * Session 4: **A Walk Through Münster** - we'll wonder around town and continue the discussion.
@@ -45,8 +45,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Wednesday, 29 July 2015
 
 * Session 1: **HTTP Security and Privacy**: PKI, HTTPS everywhere, authentication, cookies, fingerprinting, onion routing
- * Presentation: _HTTP Security Overview_ (EKR or Mike West)
- * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry / Georg Koppen)
+ * Presentation: _HTTP Security Overview_ (Eric Rescorla?)
+ * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry?)
 * Session 2: **HTTP Security and Privacy** (continued)
 * Session 3: **HTTP Semantics** - Headers, Methods and Status codes, and more subtle things
  * Presentation: _Evolving HTTP Header Fields_ (Julian Reschke)
