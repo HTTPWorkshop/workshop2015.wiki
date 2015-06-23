@@ -28,7 +28,7 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
   * Presentation: _A Browser's View of HTTP_ (Patrick McManus?)
   * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp?)
 * Session 3: **HTTP/2**: experiences, experiments and issues
- * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing?)
+ * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing)
 * Session 4: [Unconference](Unconference)
 
 On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied form.
