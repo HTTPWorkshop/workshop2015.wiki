@@ -45,8 +45,8 @@ On Monday night, dinner is sponsored by Mozilla. Please RSVP with the supplied f
 ## Wednesday, 29 July 2015
 
 * Session 1: **HTTP Security and Privacy**: PKI, HTTPS everywhere, authentication, cookies, fingerprinting, onion routing
- * Presentation: _HTTP Security Overview_ (Eric Rescorla?)
- * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry?)
+ * Presentation: _HTTP Security Overview_ (Eric Rescorla)
+ * Presentation: _HTTP Privacy and Anonymity_ (Mike Perry)
 * Session 2: **HTTP Security and Privacy** (continued)
 * Session 3: **HTTP Semantics** - Headers, Methods and Status codes, and more subtle things
  * Presentation: _Evolving HTTP Header Fields_ (Julian Reschke)
