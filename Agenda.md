@@ -26,7 +26,7 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
   * Presentation: _HTTP, In Theory_ (Roy Fielding)
 * Session 2: **HTTP in practice**: clients, server and intermediary viewpoints and concerns
   * Presentation: _A Browser's View of HTTP_ (Patrick McManus?)
-  * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp?)
+  * Presentation: _An Intermediary's View of HTTP_ (Poul-Henning Kamp)
 * Session 3: **HTTP/2**: experiences, experiments and issues
  * Presentation: _HTTP/2 Implementation Experiences_ (Stefan Eissing)
 * Session 4: [Unconference](Unconference)
