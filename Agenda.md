@@ -16,7 +16,7 @@
 
 Some sessions will include planned presentations to get discussion going, but the main focus will always be on generating discussion, not just sitting and watching slides. As a result, we will give strong instructions to presenters to assume an expert audience, to be concise, and to identify major questions and unknowns to spur further discussion.
 
-A few sessions are identified as "[unconference](https://en.wikipedia.org/wiki/Unconference)" sessions. Planning for them happens over on the [Unconference wiki page](Unconference) - please suggest a session there if you have a specific topic you'd like to discuss.
+A few sessions are identified as "[unconference](https://en.wikipedia.org/wiki/Unconference)" sessions. Planning for them happens over on the [Unconference wiki page](Unconference) - please suggest a session there if you have a specific topic you'd like to discuss or an idea you'd like to present.
 
 The mapping to sessions below is rough, and we expect to adapt the agenda as the workshop progresses.
 
