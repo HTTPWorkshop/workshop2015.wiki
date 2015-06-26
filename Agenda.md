@@ -22,7 +22,7 @@ The mapping to sessions below is rough, and we expect to adapt the agenda as the
 
 ## Monday, 27 July 2015
 
-* Session 1: **Welcome, introductions, housekeeping**
+* Session 1: **Welcome, introductions, discuss agenda, housekeeping**
   * Presentation: _HTTP, In Theory_ (Roy Fielding)
 * Session 2: **HTTP in practice**: clients, server and intermediary viewpoints and concerns
   * Presentation: _A Browser's View of HTTP_ (Patrick McManus)
