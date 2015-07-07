@@ -10,3 +10,7 @@ I'd like to discuss the following points during an unconference session, I'll tr
 * the challenges faced at each OSI layer
 * what are the absolute minimal routing keys a load balancer needs to make it possible to design a scalable infrastructure
 * how to aim for 100+ Gbps by processing these keys at minimal cost
+
+## [john border] Proposed Topic: Performance in High Latency Environments
+
+I would like to discuss web page performance in high latency environments such as satellite networks.  In particular, how to maximize parallelism and how to take advantage of Server Push.
