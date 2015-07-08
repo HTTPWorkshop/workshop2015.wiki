@@ -17,9 +17,9 @@ I would like to discuss web page performance in high latency environments such a
 
 ## [john border] Proposed Topic: Technical Challenges re Implementing Privacy with Proxies
 Independent from the question of whether or not proxies are still needed, I would like to discuss the technical challenges associated with implementing a secure proxy solution.  This includes:
-    * Being able to trust the proxy to be who it says it is and do the right things. 
-    * Being able to select which pages (objects?) are accessible to the proxy and which must bypass or pass transparently through the proxy.  Another way to look at it is be able to determine for which pages (objects?) privacy protection is sufficient versus stronger protection is required.  
-    * Securing (with at least privacy) communication between the client and proxy.  Is this always needed or can it be optional (up to the user) e.g. when the client and proxy are adjacent inside of a secure environment?
-    * Securing (with at least privacy) communication between the proxy and the server.
-    * Supporting cascading and/or parallel proxies.  (Cascading seems really hard re user opt in.)
+* Being able to trust the proxy to be who it says it is and do the right things. 
+* Being able to select which pages (objects?) are accessible to the proxy and which must bypass or pass transparently through the proxy.  Another way to look at it is be able to determine for which pages (objects?) privacy protection is sufficient versus stronger protection is required.  
+* Securing (with at least privacy) communication between the client and proxy.  Is this always needed or can it be optional (up to the user) e.g. when the client and proxy are adjacent inside of a secure environment?
+* Securing (with at least privacy) communication between the proxy and the server.
+* Supporting cascading and/or parallel proxies.  (Cascading seems really hard re user opt in.)
 Of course, I expect some (if not most or all) of this stuff to be covered by existing agenda items.  So, I was thinking Wednesday rather than Monday.
