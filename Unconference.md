@@ -22,4 +22,5 @@ Independent from the question of whether or not proxies are still needed, I woul
 * Securing (with at least privacy) communication between the client and proxy.  Is this always needed or can it be optional (up to the user) e.g. when the client and proxy are adjacent inside of a secure environment?
 * Securing (with at least privacy) communication between the proxy and the server.
 * Supporting cascading and/or parallel proxies.  (Cascading seems really hard re user opt in.)
+
 Of course, I expect some (if not most or all) of this stuff to be covered by existing agenda items.  So, I was thinking Wednesday rather than Monday.
