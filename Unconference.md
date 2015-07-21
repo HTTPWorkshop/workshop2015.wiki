@@ -2,6 +2,12 @@
 
 *If you have a suggestion for an Unconference session, please describe it below, separating it with a header. If you'd like to make a presentation, please note that.*
 
+## [phk] PGP key signing
+
+We should put some signatures on some PGP keys.
+
+Please print out and bring sufficient paper slips with your PGP key's ID + fingerprint.
+
 ## [willy] Proposed topic: web infrastructure scaling challenges
 
 I'd like to discuss the following points during an unconference session, I'll try to bring a few elements, not necessarily slides but at least a bit of data. It could be nice at the end of the first day given that it could complement PHK's presentation of intermediaries:
