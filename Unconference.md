@@ -6,7 +6,7 @@
 
 We should put some signatures on some PGP keys.
 
-Please print out and bring sufficient paper slips with your PGP key's ID + fingerprint.
+Please add your pgp key to [PGP-keys](https://github.com/HTTPWorkshop/workshop/wiki/PGP-keys) and bring government-issued photo-id to the PGP signing.
 
 ## [willy] Proposed topic: web infrastructure scaling challenges
 
