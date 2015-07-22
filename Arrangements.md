@@ -34,7 +34,7 @@ Approximate travel times to Münster by train from:
 
 The most convenient DB station to arrive at is 'Münster (Westf) Hbf' (where 'Westf' stands for 'Westfalen'; there are a few more places called 'Münster' in Germany).
 
-Taxis will be available at the station.
+Note that Münster's train station building is currently being re-built, so there'll be lots of construction around. Taxis will be available at the current exit of the station (for some value of "station").
 
 ## Accommodation
 
