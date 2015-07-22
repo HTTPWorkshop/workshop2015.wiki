@@ -20,6 +20,8 @@ There's also the local airport Münster/Osnabrück (FMO) which can be the best c
 
 (People arriving from the UK note that there's a nice direct flight from London "Southend")
 
+Attendees who are willing to make their arrival details public can do so here: https://docs.google.com/spreadsheets/d/13USqwRhyx8dOrGLgcEoodqHZ3EadSFy6wqRqVk4VRCo/edit#gid=0 - it might help sharing taxis and finding your way from DUS to Münster.
+
 
 Details of train service to Münster can be found at [bahn.de](http://www.bahn.de/i/view/overseas/en/index.shtml).
 
