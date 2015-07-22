@@ -56,6 +56,8 @@ The meeting hotel is around 1.5 miles from downtown with relatively frequent (12
 
 During the meeting and depending on weather conditions, it may be a good idea to rent a bicycle (either at the hotel or at the train station (https://www.radstation.de))
 
+For people interested in Münster's history, I have used Calibre to combine several Wikipedia pages into ebooks (so you can have them available while working around), both in epub and mobi format. You can get them from (https://www.dropbox.com/sh/mhvb24ppmhlz0mv/AADphoMZAzUE3R_VkJucJFIga?dl=0).
+
 
 ## When stuck...
 
