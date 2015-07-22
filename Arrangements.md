@@ -57,4 +57,4 @@ During the meeting and depending on weather conditions, it may be a good idea to
 
 ## When stuck...
 
-Feel free to contact Julian Reschke (xmpp:julian.reschke@greenbytes.de or skype:julian.reschke)
+Feel free to contact Julian Reschke (xmpp:julian.reschke@gmail.com or skype:julian.reschke)
