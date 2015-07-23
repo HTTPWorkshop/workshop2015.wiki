@@ -26,6 +26,7 @@ below, and bring government issued photo-id to the PGP key-signing.
 ***
     pub   2048R/3BDEFDDE 2015-03-03 [expires: 2018-03-02]
           Key fingerprint = 1F25 A21D 3C2A 7F22 4C25  389F 4A67 D3E9 3BDE FDDE
+    uid       [ultimate] Mark Nottingham <mnot@mnot.net>
     uid       [ultimate] Mark Nottingham (OpenPGP Card) <mnot@mnot.net>
     uid       [ultimate] Mark Nottingham <mnot@pobox.com>
     sub   2048R/B16121FD 2015-03-03 [expires: 2018-03-02]
