@@ -36,6 +36,8 @@ The most convenient DB station to arrive at is 'Münster (Westf) Hbf' (where 'We
 
 Note that Münster's train station building is currently being re-built, so there'll be lots of construction around. Taxis will be available at the current exit of the station (for some value of "station").
 
+You can also take a bus: line 6 to "Kinderhaus", exit "Germania Campus" (during the day) or N81 to "Moorhook" (in the late evening). Both leave from bus station B2, which is in *front* of the (non-existing) train station; when you exit the train station turn right twice and use the tunnel to get to the front.
+
 ## Accommodation
 
 We strongly suggest you stay at the Factory Hotel; special rates will be e-mailed to you.
