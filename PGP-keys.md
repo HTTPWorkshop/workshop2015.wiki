@@ -32,3 +32,12 @@ below, and bring government issued photo-id to the PGP key-signing.
     sub   2048R/B16121FD 2015-03-03 [expires: 2018-03-02]
     sub   2048R/F5A8F8DA 2015-03-03 [expires: 2018-03-02]
 ***
+***
+    pub   1024D/E04F9A89 2001-04-03
+          Key fingerprint = CBA5 A7C2 1EC1 4331 4C41  393E 5B96 8010 E04F 9A89
+    uid                  Roy T. Fielding <fielding@gbiv.com>
+    uid                  Roy T. Fielding <fielding@apache.org>
+    uid                  Roy T. Fielding <fielding@adobe.com>
+    sub   1024g/69724023 2001-04-03
+***
+***
