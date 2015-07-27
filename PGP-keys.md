@@ -41,3 +41,8 @@ below, and bring government issued photo-id to the PGP key-signing.
     sub   1024g/69724023 2001-04-03
 ***
 ***
+    pub   2048R/7FEAFB7C 2011-01-17
+          Key fingerprint = 1D9F 5372 F320 54EC FB24  D0E3 68F3 7833 7FEA FB7C
+    uid                  Brad Fitzpatrick <brad@danga.com>
+    sub   2048R/0BE28D43 2011-01-17
+***
