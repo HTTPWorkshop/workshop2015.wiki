@@ -30,3 +30,11 @@ Independent from the question of whether or not proxies are still needed, I woul
 * Supporting cascading and/or parallel proxies.  (Cascading seems really hard re user opt in.)
 
 Of course, I expect some (if not most or all) of this stuff to be covered by existing agenda items.  So, I was thinking Wednesday rather than Monday.
+
+## [kazuho] Proposed Topic: Writing a fast HTTP/1 parser
+
+This 5-minute presentation explains how you can write a very fast HTTP parser.
+
+[PicoHTTPParser](https://github.com/h2o/picohttpparser) (which is used by H2O) is a HTTP parser 10x than http-parser (which is based on Nginx's parser) of Node.js that was around in 2014.
+
+HTTP/1 parsing might seem like an out-dated topic, but in HTTP/2 we need to parse headers anyways, therefore sharing the implementation techniques of text parsers would be beneficial.
