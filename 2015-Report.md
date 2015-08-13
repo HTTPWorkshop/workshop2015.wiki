@@ -53,3 +53,5 @@ We also got a number of suggestions for improvements to the format, etc., as wel
 A few people noted in their feedback what a number of us had noticed and discussed: we need more diversity in this community, especially women.
 
 Overall, it's pretty clear that holding an event like this is valuable, because it gives a rare opportunity for the HTTP community to come together and reflect upon how the protocol is used, discover new perspectives and understandings, and explore how it might change in the future.
+
+![HTTP Workshop 2015 Attendees](http://httpworkshop.github.io/workshop/pictures/IMG_1087.jpg)
