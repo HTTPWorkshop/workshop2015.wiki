@@ -18,6 +18,10 @@ The [agenda](https://github.com/HTTPWorkshop/workshop/wiki/Agenda) was loosely s
 * [Evolving HTTP Header Fields](https://httpworkshop.github.io/workshop/presentations/reschke-headers/) - Julian Reschke
 * [Blind Proxy Caching](https://httpworkshop.github.io/workshop/presentations/thomson-cache.pdf) - Martin Thomson
 
+Besides the discussion "in the room", there were also a number of hallway discussions and social events, including a welcome drink by Akamai, and dinners hosted by Mozilla and Google. 
+
+![HTTP Workshop 2015 Attendees](https://httpworkshop.github.io/workshop/pictures/IMG_1082.jpg)
+
 We also had a number of impromptu presentations, on topics like [HTTP load balancer implementation concerns](https://httpworkshop.github.io/workshop/presentations/tarreau-lb.pdf), a [high-performance HTTP/1 parser](https://httpworkshop.github.io/workshop/presentations/oku-picohttpparser.pdf), [HTTP/2 prioritization](https://httpworkshop.github.io/workshop/presentations/moto-priority.pdf) and [HTTP/2 testing](https://httpworkshop.github.io/workshop/presentations/moto-h2spec.pdf).
 
 On the last day, we brainstormed a [list of ideas](https://github.com/HTTPWorkshop/workshop/wiki/HTTP-Ideas) for future consideration in HTTP. It's long and very tentative, but interesting reading none the less. 
