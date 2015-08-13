@@ -6,19 +6,19 @@ In July, nearly 40 engineers got together for the first HTTP Workshop in Münste
 
 The [agenda](https://github.com/HTTPWorkshop/workshop/wiki/Agenda) was loosely structured around a few "anchor" presentations and lots of time for discussion and hallway meetings. These included:
 
-* [HTTP, In Theory](http://httpworkshop.github.io/workshop/presentations/fielding-theory.pdf) - Roy Fielding
-* [HTTP in Practice: From the Browser](http://httpworkshop.github.io/workshop/presentations/mcmanus-browser/) - Patrick McManus
-* [A Cheesy Look at HTTP - from the middle of the sandwich](http://httpworkshop.github.io/workshop/presentations/kamp-middle.pdf) - Poul-Henning Kamp
-* [mod_h2: Implementing HTTP/2 for Apache HTTPD](http://httpworkshop.github.io/workshop/presentations/eissing-h2/#/) - Stefan Eissing
-* [HTTP and Transport](http://httpworkshop.github.io/workshop/presentations/iyengar-transport.pdf) - Jana Iyengar
-* [QUIC: Redefining Internet Transport](http://httpworkshop.github.io/workshop/presentations/iyengar-quic.pdf) - Jana Iyengar
-* [QUIC Evaluation](http://httpworkshop.github.io/workshop/presentations/carlucci-quic-eval.pdf) - Gaetano Carlucci
+* [HTTP, In Theory](https://httpworkshop.github.io/workshop/presentations/fielding-theory.pdf) - Roy Fielding
+* [HTTP in Practice: From the Browser](https://httpworkshop.github.io/workshop/presentations/mcmanus-browser/) - Patrick McManus
+* [A Cheesy Look at HTTP - from the middle of the sandwich](https://httpworkshop.github.io/workshop/presentations/kamp-middle.pdf) - Poul-Henning Kamp
+* [mod_h2: Implementing HTTP/2 for Apache HTTPD](https://httpworkshop.github.io/workshop/presentations/eissing-h2/#/) - Stefan Eissing
+* [HTTP and Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-transport.pdf) - Jana Iyengar
+* [QUIC: Redefining Internet Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-quic.pdf) - Jana Iyengar
+* [QUIC Evaluation](https://httpworkshop.github.io/workshop/presentations/carlucci-quic-eval.pdf) - Gaetano Carlucci
 * HTTP Security overview - Eric Rescola
-* [Privacy and Anonymity Properties of HTTP/2, SPDY, QUIC, and TLS 1.3](http://httpworkshop.github.io/workshop/presentations/perry-privacy.pdf) - Mike Perry
-* [Evolving HTTP Header Fields](http://httpworkshop.github.io/workshop/presentations/reschke-headers/) - Julian Reschke
-* [Blind Proxy Caching](http://httpworkshop.github.io/workshop/presentations/thomson-cache.pdf) - Martin Thomson
+* [Privacy and Anonymity Properties of HTTP/2, SPDY, QUIC, and TLS 1.3](https://httpworkshop.github.io/workshop/presentations/perry-privacy.pdf) - Mike Perry
+* [Evolving HTTP Header Fields](https://httpworkshop.github.io/workshop/presentations/reschke-headers/) - Julian Reschke
+* [Blind Proxy Caching](https://httpworkshop.github.io/workshop/presentations/thomson-cache.pdf) - Martin Thomson
 
-We also had a number of impromptu presentations, on topics like [HTTP load balancer implementation concerns](http://httpworkshop.github.io/workshop/presentations/tarreau-lb.pdf), a [high-performance HTTP/1 parser](http://httpworkshop.github.io/workshop/presentations/oku-picohttpparser.pdf), [HTTP/2 prioritization](http://httpworkshop.github.io/workshop/presentations/moto-priority.pdf) and [HTTP/2 testing](http://httpworkshop.github.io/workshop/presentations/moto-h2spec.pdf).
+We also had a number of impromptu presentations, on topics like [HTTP load balancer implementation concerns](https://httpworkshop.github.io/workshop/presentations/tarreau-lb.pdf), a [high-performance HTTP/1 parser](https://httpworkshop.github.io/workshop/presentations/oku-picohttpparser.pdf), [HTTP/2 prioritization](https://httpworkshop.github.io/workshop/presentations/moto-priority.pdf) and [HTTP/2 testing](https://httpworkshop.github.io/workshop/presentations/moto-h2spec.pdf).
 
 On the last day, we brainstormed a [list of ideas](https://github.com/HTTPWorkshop/workshop/wiki/HTTP-Ideas) for future consideration in HTTP. It's long and very tentative, but interesting reading none the less. 
 
@@ -54,4 +54,4 @@ A few people noted in their feedback what a number of us had noticed and discuss
 
 Overall, it's pretty clear that holding an event like this is valuable, because it gives a rare opportunity for the HTTP community to come together and reflect upon how the protocol is used, discover new perspectives and understandings, and explore how it might change in the future.
 
-![HTTP Workshop 2015 Attendees](http://httpworkshop.github.io/workshop/pictures/IMG_1087.jpg)
+![HTTP Workshop 2015 Attendees](https://httpworkshop.github.io/workshop/pictures/IMG_1087.jpg)
