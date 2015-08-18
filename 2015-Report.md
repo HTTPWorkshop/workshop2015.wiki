@@ -13,7 +13,7 @@ The [agenda](https://github.com/HTTPWorkshop/workshop/wiki/Agenda) was loosely s
 * [HTTP and Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-transport.pdf) - Jana Iyengar
 * [QUIC: Redefining Internet Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-quic.pdf) - Jana Iyengar
 * [QUIC Evaluation](https://httpworkshop.github.io/workshop/presentations/carlucci-quic-eval.pdf) - Gaetano Carlucci
-* HTTP Security overview - Eric Rescola
+* HTTP Security overview - Eric Rescorla
 * [Privacy and Anonymity Properties of HTTP/2, SPDY, QUIC, and TLS 1.3](https://httpworkshop.github.io/workshop/presentations/perry-privacy.pdf) - Mike Perry
 * [Evolving HTTP Header Fields](https://httpworkshop.github.io/workshop/presentations/reschke-headers/) - Julian Reschke
 * [Blind Proxy Caching](https://httpworkshop.github.io/workshop/presentations/thomson-cache.pdf) - Martin Thomson
