@@ -58,4 +58,46 @@ A few people noted in their feedback what a number of us had noticed and discuss
 
 Overall, it's pretty clear that holding an event like this is valuable, because it gives a rare opportunity for the HTTP community to come together and reflect upon how the protocol is used, discover new perspectives and understandings, and explore how it might change in the future.
 
+## Attendees
+
+The attendees of the 2015 HTTP Workshop were (in alphabetical order):
+
+* Andreas Garkuscha (Apple)
+* Arnaud Braud (Orange)
+* Barry Leiba (IESG, Huawei)
+* Brad Fitzpatrick (Google)
+* Dan Druta (AT&T)
+* Daniel Stenberg (Firefox, Curl)
+* Eric Rescorla (Mozilla)
+* Erik Nygren (Akamai)
+* Gaetano Carlucci (Politecnico di Bari)
+* Georg Koppen (Tor)
+* Herve Ruellan (Canon)
+* Hooman Beheshti (Fastly)
+* Ian Swett (Google)
+* Igor Sysoev (NGINX)
+* Ilya Grigorik (Google)
+* Jana Iyengar (Google)
+* John Border (Hughes)
+* Julian Reschke (Program Committee, Greenbytes)
+* Kaoru Maeda (Lepidum)
+* Kazuho Oku (DeNA, H20)
+* Marcus Ihlar (Ericsson)
+* Mark Nottingham (Program Committee, Akamai)
+* Martin Thomson (Program Committee, Mozilla)
+* Mike Bishop (Microsoft)
+* Mike Perry (Tor)
+* Mike West (Google)
+* Moritz Steiner (Akamai)
+* Moto Ishizawa (Yahoo! Japan, Sasazka)
+* Patrick McManus (Mozilla)
+* Poul-Henning Kamp (Varnish)
+* Rob Trace (Microsoft)
+* Roy Fielding (Program Committee, Adobe)
+* Salvatore Loreto (Ericsson)
+* Scott Marshall (Apple)
+* Stefan Eissing (Greenbytes)
+* Valentin Bartenev (NGINX)
+* Willy Tarreau (HAProxy)
+
 ![HTTP Workshop 2015 Attendees](https://httpworkshop.github.io/workshop/pictures/IMG_1087.jpg)
