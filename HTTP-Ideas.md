@@ -13,15 +13,23 @@
   * Peer-to-peer / distributed HTTP / content-centric networking / NDN
   * Mobility
 * Up-front routing information
+
+  _point here is to make it possible for so called "http routers" (mostly load balancers and possibly caches) not to have to decipher TLS just to get the information needed to take a routing decision. Among these elements we could have a short hash of the URL and a short server identifier_
 * Web browsing focus? Other use cases? E.g., IoT?
   * Browser Profile for HTTP
   * Other profiles? E.g., IoT, app
 * Multiple metadata buckets / labels
 * Data-aware header encoding
 * Firm limits on protocol elements (sizes, etc.)
+
+  _Discussions have long shown there's no one-size-fits-all, but having no limits on most protocol elements is even harder to deal with in many implementations than agreed-on hard-limits and creates more interoperability issues (eg: header length implied by large cookies). Specifically we should define which parts should be negociable and which ones fixed._
 * Energy efficiency
+
+  _may imply to consider profiles (cf above). Eg: no TLS, different compression for CPU efficiency, different compression for radio efficiency, and so on_
 * Clear layering / modularity - esp. relation to transport
 * Semantic backwards compatibility - how much can we break?
+
+  _this is of particular importance for protocol gateways (eg: H/3 to H/1)_
 * Security / encryption requirements
 * Resistance to traffic analysis
 * Built-in onion routing (lite?)
