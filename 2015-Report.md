@@ -22,9 +22,9 @@ Besides the discussion "in the room", there were also a number of hallway discus
 
 ![HTTP Workshop 2015 Attendees](https://httpworkshop.github.io/workshop2015/pictures/IMG_1082.jpg)
 
-We also had a number of impromptu presentations, on topics like [HTTP load balancer implementation concerns](https://httpworkshop.github.io/workshop/presentations/tarreau-lb.pdf), a [high-performance HTTP/1 parser](https://httpworkshop.github.io/workshop/presentations/oku-picohttpparser.pdf), [HTTP/2 prioritization](https://httpworkshop.github.io/workshop/presentations/moto-priority.pdf) and [HTTP/2 testing](https://httpworkshop.github.io/workshop/presentations/moto-h2spec.pdf).
+We also had a number of impromptu presentations, on topics like [HTTP load balancer implementation concerns](https://httpworkshop.github.io/workshop2015/presentations/tarreau-lb.pdf), a [high-performance HTTP/1 parser](https://httpworkshop.github.io/workshop2015/presentations/oku-picohttpparser.pdf), [HTTP/2 prioritization](https://httpworkshop.github.io/workshop2015/presentations/moto-priority.pdf) and [HTTP/2 testing](https://httpworkshop.github.io/workshop2015/presentations/moto-h2spec.pdf).
 
-On the last day, we brainstormed a [list of ideas](https://github.com/HTTPWorkshop/workshop/wiki/HTTP-Ideas) for future consideration in HTTP. It's long and very tentative, but interesting reading none the less. 
+On the last day, we brainstormed a [list of ideas](https://github.com/HTTPWorkshop/workshop2015/wiki/HTTP-Ideas) for future consideration in HTTP. It's long and very tentative, but interesting reading none the less. 
 
 See also Daniel Sternberg's blog entries: [1](http://daniel.haxx.se/blog/2015/07/27/the-http-workshop-started/), [2](http://daniel.haxx.se/blog/2015/07/28/http-workshop-second-day/), [3](http://daniel.haxx.se/blog/2015/07/29/a-third-day-of-http-workshopping/), [4](http://daniel.haxx.se/blog/2015/07/31/the-last-http-workshop-day/).
 
