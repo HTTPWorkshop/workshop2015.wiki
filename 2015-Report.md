@@ -4,19 +4,19 @@
 
 In July, nearly 40 engineers got together for the first HTTP Workshop in Münster, Germany. Over four days, we discussed the use and evolution of the Web's protocol. These people included not only those active in the HTTP Working Group, but also engineers that don't necessarily have the time to track such efforts closely. 
 
-The [agenda](https://github.com/HTTPWorkshop/workshop/wiki/Agenda) was loosely structured around a few "anchor" presentations and lots of time for discussion and hallway meetings. These included:
+The [agenda](https://github.com/HTTPWorkshop/workshop2015/wiki/Agenda) was loosely structured around a few "anchor" presentations and lots of time for discussion and hallway meetings. These included:
 
-* [HTTP, In Theory](https://httpworkshop.github.io/workshop/presentations/fielding-theory.pdf) - Roy Fielding
-* [HTTP in Practice: From the Browser](https://httpworkshop.github.io/workshop/presentations/mcmanus-browser/) - Patrick McManus
-* [A Cheesy Look at HTTP - from the middle of the sandwich](https://httpworkshop.github.io/workshop/presentations/kamp-middle.pdf) - Poul-Henning Kamp
-* [mod_h2: Implementing HTTP/2 for Apache HTTPD](https://httpworkshop.github.io/workshop/presentations/eissing-h2/#/) - Stefan Eissing
-* [HTTP and Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-transport.pdf) - Jana Iyengar
-* [QUIC: Redefining Internet Transport](https://httpworkshop.github.io/workshop/presentations/iyengar-quic.pdf) - Jana Iyengar
-* [QUIC Evaluation](https://httpworkshop.github.io/workshop/presentations/carlucci-quic-eval.pdf) - Gaetano Carlucci
-* [HTTP, Security and You](https://httpworkshop.github.io/workshop/presentations/rescorla-security.pdf) - Eric Rescorla
-* [Privacy and Anonymity Properties of HTTP/2, SPDY, QUIC, and TLS 1.3](https://httpworkshop.github.io/workshop/presentations/perry-privacy.pdf) - Mike Perry
-* [Evolving HTTP Header Fields](https://httpworkshop.github.io/workshop/presentations/reschke-headers/) - Julian Reschke
-* [Blind Proxy Caching](https://httpworkshop.github.io/workshop/presentations/thomson-cache.pdf) - Martin Thomson
+* [HTTP, In Theory](https://httpworkshop.github.io/workshop2015/presentations/fielding-theory.pdf) - Roy Fielding
+* [HTTP in Practice: From the Browser](https://httpworkshop.github.io/workshop2015/presentations/mcmanus-browser/) - Patrick McManus
+* [A Cheesy Look at HTTP - from the middle of the sandwich](https://httpworkshop.github.io/workshop2015/presentations/kamp-middle.pdf) - Poul-Henning Kamp
+* [mod_h2: Implementing HTTP/2 for Apache HTTPD](https://httpworkshop.github.io/workshop2015/presentations/eissing-h2/#/) - Stefan Eissing
+* [HTTP and Transport](https://httpworkshop.github.io/workshop2015/presentations/iyengar-transport.pdf) - Jana Iyengar
+* [QUIC: Redefining Internet Transport](https://httpworkshop.github.io/workshop2015/presentations/iyengar-quic.pdf) - Jana Iyengar
+* [QUIC Evaluation](https://httpworkshop.github.io/workshop2015/presentations/carlucci-quic-eval.pdf) - Gaetano Carlucci
+* [HTTP, Security and You](https://httpworkshop.github.io/workshop2015/presentations/rescorla-security.pdf) - Eric Rescorla
+* [Privacy and Anonymity Properties of HTTP/2, SPDY, QUIC, and TLS 1.3](https://httpworkshop.github.io/workshop2015/presentations/perry-privacy.pdf) - Mike Perry
+* [Evolving HTTP Header Fields](https://httpworkshop.github.io/workshop2015/presentations/reschke-headers/) - Julian Reschke
+* [Blind Proxy Caching](https://httpworkshop.github.io/workshop2015/presentations/thomson-cache.pdf) - Martin Thomson
 
 Besides the discussion "in the room", there were also a number of hallway discussions and social events, including a welcome drink by Akamai, and dinners hosted by Mozilla and Google. 
 
